@@ -18,7 +18,7 @@ A custom-built, comprehensive network scanning tool developed in Python. This ut
 
 1. **Clone the Repository:**
    ```Bash
-   git clone [https://github.com/YourUsername/Python-Network-Scanner.git](https://github.com/YourUsername/Python-Network-Scanner.git)
+   git clone [https://github.com/Manavsoniqwq/Python-Network-Scanner.git](https://github.com/Manavsoniqwq/Python-Network-Scanner.git)
    cd Python-Network-Scanner
 
 2. **Install Dependencies (Requires root/admin privileges for scapy):**
